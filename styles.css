@@ -769,3 +769,48 @@ h3::after {
         padding: 0.4rem 0.8rem;
     }
 }
+
+/* Footer Styles */
+.site-footer {
+    padding: 2rem 0;
+    margin-top: 3rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.footer-content:hover {
+    opacity: 1;
+}
+
+.footer-text {
+    height: 1.5rem;
+    filter: invert(1) brightness(0.9);
+}
+
+.footer-heart {
+    height: 1.2rem;
+    filter: brightness(0) saturate(100%) invert(68%) sepia(45%) saturate(1234%) hue-rotate(125deg) brightness(89%) contrast(96%);
+}
+
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+    
+    .footer-text {
+        height: 1.25rem;
+    }
+    
+    .footer-heart {
+        height: 1rem;
+    }
+}
