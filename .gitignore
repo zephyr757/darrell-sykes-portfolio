@@ -1,0 +1,9 @@
+# Ignore non-web files
+*.docx
+*.pdf
+*.png
+CLAUDE.md
+
+# System files
+.DS_Store
+Thumbs.db

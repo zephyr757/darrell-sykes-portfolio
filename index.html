@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Darrell Sykes - Regional Ocean Controller</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="hero">
+            <div class="hero-content">
+                <h1 class="name">Darrell Sykes</h1>
+                <h2 class="title">Regional Ocean Controller</h2>
+                <p class="company">Schenker Americas, Inc.</p>
+                <p class="summary">Finance leader with 15+ years' experience driving performance through actionable insights and strategic decision-making</p>
+            </div>
+        </header>
+
+        <main class="content">
+            <section class="contact-section">
+                <h3>Connect</h3>
+                <div class="contact-grid">
+                    <a href="mailto:DarrellESykes@gmail.com" class="contact-item">
+                        <span class="contact-label">Email</span>
+                        <span class="contact-value">DarrellESykes@gmail.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/darrell-sykes-1470801a/" class="contact-item" target="_blank">
+                        <span class="contact-label">LinkedIn</span>
+                        <span class="contact-value">View Profile</span>
+                    </a>
+                    <a href="tel:+17572776491" class="contact-item">
+                        <span class="contact-label">Phone</span>
+                        <span class="contact-value">(757) 277-6491</span>
+                    </a>
+                    <div class="contact-item">
+                        <span class="contact-label">Location</span>
+                        <span class="contact-value">Chesapeake, VA 23325</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="experience-section">
+                <h3>Experience</h3>
+                <div class="experience-grid">
+                    <div class="experience-item current">
+                        <div class="experience-header">
+                            <h4>Regional Ocean Controller</h4>
+                            <span class="duration">2018 - Present</span>
+                        </div>
+                        <p class="company-name">Schenker Americas, Inc.</p>
+                        <ul class="achievements">
+                            <li>Analyze financial results and trends, providing management with data-driven insights through comprehensive variance analysis</li>
+                            <li>Developed bottom-up budget of over €569 million for the region</li>
+                            <li>Managed process to distribute $317 million budget to 26 US branches</li>
+                            <li>Developed Excel solution to streamline budget process, reducing time to completion by 2 weeks</li>
+                            <li>Designed daily gross profit reporting, resulting in 15% reduction in out-of-period adjustments and 90% reduction in manual adjustments</li>
+                            <li>Generate comprehensive quarterly and multi-year forecasts</li>
+                            <li>Serve as finance subject matter expert for ocean product and mentor junior finance members</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <h4>Collections Manager</h4>
+                            <span class="duration">2010 - 2018</span>
+                        </div>
+                        <p class="company-name">Schenker Americas, Inc.</p>
+                        <ul class="achievements">
+                            <li>Oversaw $60 million collection portfolio of the company's top customers</li>
+                            <li>Supervised and coordinated activities of up to 12 collections employees, reducing delinquency to 15%</li>
+                            <li>Participated in Accounts Receivable integration post-acquisition, reducing bad debt by $18 million</li>
+                            <li>Drove team capabilities through targeted coaching and development initiatives</li>
+                            <li>Acted as escalation point for complex collection issues, investigating root causes to resolve disputes</li>
+                            <li>Collaborated cross-functionally with sales and divisional leadership to manage credit risk</li>
+                            <li>Designed and implemented standard customer aging statements</li>
+                            <li>Served as subject matter expert in offshoring initiative</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="skills-section">
+                <h3>Core Competencies</h3>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4>Financial Management</h4>
+                        <ul>
+                            <li>Budgeting & Forecasting</li>
+                            <li>Variance & P&L Analysis</li>
+                            <li>Strategic Financial Planning</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Leadership</h4>
+                        <ul>
+                            <li>Team Leadership</li>
+                            <li>Training & Development</li>
+                            <li>Cross-functional Collaboration</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Technical</h4>
+                        <ul>
+                            <li>SAP, Advanced Excel</li>
+                            <li>Tableau, PowerPoint</li>
+                            <li>US GAAP, IFRS</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="education-section">
+                <h3>Education</h3>
+                <div class="education-item">
+                    <h4>Master of Science in Accounting</h4>
+                    <p class="school">Old Dominion University</p>
+                    <span class="year">2023</span>
+                </div>
+            </section>
+
+            <section class="resume-viewer-section">
+                <div class="resume-header">
+                    <h3>Interactive Resume</h3>
+                    <div class="resume-controls">
+                        <button id="styleToggle" class="control-btn">Plain Style</button>
+                        <button id="colorToggle" class="control-btn">Remove Color</button>
+                        <button id="printBtn" class="control-btn">Print Resume</button>
+                        <button id="downloadBtn" class="control-btn">Download PDF</button>
+                    </div>
+                </div>
+                <div id="resumeViewer" class="resume-container">
+                    <!-- Resume content will be populated by JavaScript -->
+                </div>
+            </section>
+            
+            <button id="mobileToggle" class="mobile-toggle">
+                View Full Profile & Resume
+            </button>
+        </main>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="resume-viewer.js"></script>
+</body>
+</html>
